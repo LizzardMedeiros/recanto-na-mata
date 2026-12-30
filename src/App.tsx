@@ -236,11 +236,11 @@ export default function App() {
               {[
                 { src: "/images/pousada-recanto-na-mata-fachada-jardim.jpg", alt: "Fachada e jardim da Pousada Recanto na Mata", featured: true },
                 { src: "/images/suite-recanto-na-mata-quarto.jpg", alt: "Quarto de suíte na Pousada Recanto na Mata" },
-                { src: "/images/chale-recanto-na-mata-quarto.jpg", alt: "Quarto do chalé da Pousada Recanto na Mata" },
-                { src: "/images/chale-recanto-na-mata-cozinha.jpg", alt: "Cozinha equipada do chalé da Pousada Recanto na Mata" },
-                { src: "/images/pousada-recanto-na-mata-area-verde.jpg", alt: "Área verde da Pousada Recanto na Mata" },
-                { src: "/images/suite-recanto-na-mata-ambiente.jpg", alt: "Ambiente interno de suíte na Pousada Recanto na Mata" },
                 { src: "/images/chale-recanto-na-mata-area-churrasco.jpg", alt: "Área de churrasco do chalé da Pousada Recanto na Mata" },
+                { src: "/images/chale-recanto-na-mata-banheiro.jpg", alt: "Banheiro do chalé da Pousada Recanto na Mata" },
+                { src: "/images/pousada-recanto-na-mata-area-verde.jpg", alt: "Área verde da Pousada Recanto na Mata" },
+                { src: "/images/suite-recanto-na-mata-entrada.jpg", alt: "Entrada das suítes da Pousada Recanto na Mata, com varanda e rede" },
+                { src: "/images/chale-recanto-na-mata-quarto.jpg", alt: "Quarto do chalé da Pousada Recanto na Mata, com cama de casal e beliche" },
                 { src: "/images/suite-recanto-na-mata-cama.jpg", alt: "Cama de suíte na Pousada Recanto na Mata" },
               ].map((img) => (
                 <button
