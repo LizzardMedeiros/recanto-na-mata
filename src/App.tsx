@@ -230,7 +230,7 @@ export default function App() {
             <div className="section-head section-head-center">
               <p className="section-kicker">Galeria</p>
               <h2 className="section-title">Conheça o Recanto na Mata</h2>
-              <p className="section-lead">Fotos reais da pousada, das suítes e do chalé.</p>
+              <p className="section-lead">Conheça a pousada, as suítes e o chalé. Fotos com tratamento digital.</p>
             </div>
             <div className="gallery-grid">
               {[

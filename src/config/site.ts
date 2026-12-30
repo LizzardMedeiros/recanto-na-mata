@@ -20,7 +20,6 @@ export const site = {
       "https://www.google.com/maps?q=Carolina+Venancio+de+Sousa+10+Costa+Dourada+Mucuri+BA+45930-000&output=embed",
   },
   contact: {
-    // Número informado na especificação (plan.md). Confirmar antes da publicação.
     whatsappNumber: "5531999763333",
     whatsappDisplay: "+55 (31) 99976-3333",
     instagramUrl: "https://www.instagram.com/recantonamata.praia/",
