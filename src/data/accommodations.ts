@@ -83,6 +83,10 @@ export const accommodations: Accommodation[] = [
         alt: "Quarto do chalé da Pousada Recanto na Mata, com cama de casal e beliche",
       },
       {
+        src: "/images/chale-recanto-na-mata-cozinha.jpg",
+        alt: "Cozinha equipada do chalé da Pousada Recanto na Mata, com geladeira, pia e utensílios",
+      },
+      {
         src: "/images/chale-recanto-na-mata-area-churrasco.jpg",
         alt: "Área de churrasco do chalé da Pousada Recanto na Mata",
       },
