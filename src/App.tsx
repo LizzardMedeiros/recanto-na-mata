@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { site, getWhatsAppUrl } from "./config/site";
 import { accommodations } from "./data/accommodations";
 import { faqs } from "./data/faq";
+import { Bird, BirdLogo } from "./components/Bird";
 
 function WhatsAppIcon({ size = 20 }: { size?: number }) {
   return (
@@ -65,7 +66,7 @@ export default function App() {
         <div className="container header-inner">
           <a className="brand" href="#inicio" aria-label="Pousada Recanto na Mata - início">
             <span className="brand-mark" aria-hidden="true">
-              <svg viewBox="0 0 32 32" width="34" height="34" fill="none"><path d="M16 3C10.5 9 5 14.5 5 21a11 11 0 0 0 22 0c0-6.5-5.5-12-11-18Z" fill="currentColor" opacity=".18"/><path d="M16 3C10.5 9 5 14.5 5 21a11 11 0 0 0 22 0c0-6.5-5.5-12-11-18Z" stroke="currentColor" strokeWidth="1.5"/><path d="M16 13v13M12 20l4 4 4-4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>
+              <BirdLogo />
             </span>
             <span className="brand-name">
               <span className="brand-name-main">Recanto na Mata</span>
@@ -101,7 +102,7 @@ export default function App() {
             <p className="hero-eyebrow">Costa Dourada · Mucuri · Bahia</p>
             <h1 className="hero-title">
               <span className="hero-title-top">Pousada</span>
-              Recanto na Mata
+              Recanto na <span className="hero-perch">Mata<Bird kind="cantor" /></span>
             </h1>
             <p className="hero-tagline">Seu refúgio de tranquilidade em Costa Dourada, pertinho do mar.</p>
             <p className="hero-sub">Conforto, natureza e momentos especiais para aproveitar o melhor do litoral de Mucuri, na Bahia.</p>
@@ -229,7 +230,7 @@ export default function App() {
           <div className="container">
             <div className="section-head section-head-center">
               <p className="section-kicker">Galeria</p>
-              <h2 className="section-title">Conheça o Recanto na Mata</h2>
+              <h2 className="section-title"><span className="gallery-perch">Conheça<Bird kind="pousado" /></span> o Recanto na Mata</h2>
               <p className="section-lead">Conheça a pousada, as suítes e o chalé. Fotos com tratamento digital.</p>
             </div>
             <div className="gallery-grid">
@@ -306,6 +307,7 @@ export default function App() {
               </a>
             </div>
             <div className="faq-list">
+              <Bird kind="cantor" className="bird-faq" />
               {faqs.map((faq) => (
                 <details className="faq-item" key={faq.question}>
                   <summary className="faq-question">
@@ -327,6 +329,7 @@ export default function App() {
             <img src="/images/hero.jpg" alt="" loading="lazy" width="1600" height="900" />
             <div className="cta-final-overlay" />
           </div>
+          <div className="container cta-final-bird"><Bird kind="beija-flor" /></div>
           <div className="container cta-final-content">
             <p className="section-kicker" style={{ color: "#f0d9c9" }}>Reserve sua estadia</p>
             <h2 className="cta-final-title">Seu próximo descanso pode começar aqui.</h2>
@@ -341,6 +344,7 @@ export default function App() {
       <footer className="site-footer">
         <div className="container footer-grid">
           <div className="footer-brand">
+            <span className="footer-mark" aria-hidden="true"><BirdLogo /></span>
             <p className="footer-name">{site.name}</p>
             <p className="footer-tagline">Seu refúgio de tranquilidade em Costa Dourada, pertinho do mar.</p>
             <p className="footer-address">
