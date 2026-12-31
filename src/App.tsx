@@ -12,6 +12,14 @@ function WhatsAppIcon({ size = 20 }: { size?: number }) {
   );
 }
 
+function InstagramIcon({ size = 20 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" /><circle cx="12" cy="12" r="4.3" /><line x1="17.3" y1="6.7" x2="17.31" y2="6.7" />
+    </svg>
+  );
+}
+
 function MenuIcon() {
   return (
     <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
@@ -84,6 +92,9 @@ export default function App() {
                 <li key={item.href}><a className="nav-link" href={item.href} onClick={closeMenu}>{item.label}</a></li>
               ))}
             </ul>
+            <a className="nav-instagram" href={site.contact.instagramUrl} target="_blank" rel="noopener noreferrer" aria-label={`Instagram ${site.contact.instagramHandle}`} onClick={closeMenu}>
+              <InstagramIcon size={22} /> <span className="nav-instagram-text">{site.contact.instagramHandle}</span>
+            </a>
             <a className="btn btn-primary btn-sm nav-cta" href={getWhatsAppUrl("geral")} target="_blank" rel="noopener noreferrer" onClick={closeMenu}>
               <WhatsAppIcon size={18} /> Consultar disponibilidade
             </a>
@@ -257,6 +268,11 @@ export default function App() {
                 </button>
               ))}
             </div>
+            <div className="gallery-more">
+              <a className="btn btn-outline" href={site.contact.instagramUrl} target="_blank" rel="noopener noreferrer">
+                <InstagramIcon /> Siga a pousada no Instagram
+              </a>
+            </div>
           </div>
         </section>
 
@@ -334,9 +350,14 @@ export default function App() {
             <p className="section-kicker" style={{ color: "#f0d9c9" }}>Reserve sua estadia</p>
             <h2 className="cta-final-title">Seu próximo descanso pode começar aqui.</h2>
             <p className="cta-final-text">Entre em contato e consulte disponibilidade e tarifas para sua estadia em Costa Dourada.</p>
-            <a className="btn btn-primary" href={getWhatsAppUrl("geral")} target="_blank" rel="noopener noreferrer">
-              <WhatsAppIcon /> Conversar pelo WhatsApp
-            </a>
+            <div className="hero-actions">
+              <a className="btn btn-primary" href={getWhatsAppUrl("geral")} target="_blank" rel="noopener noreferrer">
+                <WhatsAppIcon /> Conversar pelo WhatsApp
+              </a>
+              <a className="btn btn-light hero-btn-secondary" href={site.contact.instagramUrl} target="_blank" rel="noopener noreferrer">
+                <InstagramIcon /> Ver no Instagram
+              </a>
+            </div>
           </div>
         </section>
       </main>
@@ -350,6 +371,9 @@ export default function App() {
             <p className="footer-address">
               {site.location.district}, {site.location.city} - {site.location.stateCode}<br />{site.location.country}
             </p>
+            <a className="footer-instagram" href={site.contact.instagramUrl} target="_blank" rel="noopener noreferrer">
+              <InstagramIcon /> {site.contact.instagramHandle}
+            </a>
           </div>
           <div className="footer-col">
             <p className="footer-heading">Navegação</p>
